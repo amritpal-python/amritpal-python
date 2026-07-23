@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Amritpal Singh 👋
 
-<!--
-**amritpal-python/amritpal-python** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Aspiring Python Developer & AI Learner
 
-Here are some ideas to get you started:
+I am passionate about Python programming, AI, and Generative AI. I enjoy building real-world projects and continuously improving my software development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills
+- Python
+- SQL
+- Pandas
+- NumPy
+- Git & GitHub
+- Problem Solving
+
+## 🌱 Currently Learning
+- AI & Generative AI
+- Agentic AI
+- API Integration
+- Automation
+- GitHub Projects
+
+## 📂 Featured Projects
+- Python Practice Programs
+- ATM Management System
+- More projects coming soon...
+
+## 🎯 Goal
+To become a Remote Python Developer / AI Engineer and contribute to real-world software projects.
+
+## 📫 Connect with Me
+- LinkedIn:[My Linkedin Profile](https://www.linkedin.com/in/amritpal-singh-2a944a384/)
+- GitHub: https://github.com/amritpal-python
+
+⭐ Thanks for visiting my profile!
