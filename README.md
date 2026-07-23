@@ -32,3 +32,5 @@ To become a Remote Python Developer / AI Engineer and contribute to real-world s
 - GitHub: https://github.com/amritpal-python
 
 ⭐ Thanks for visiting my profile!
+Happy Coding!
+
